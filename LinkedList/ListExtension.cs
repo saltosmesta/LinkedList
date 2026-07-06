@@ -14,5 +14,6 @@ static public class ListExtension
     static public void Count(this LinkedList<int> list)
     {
         Console.WriteLine(list.Count);
+        Console.WriteLine("Fedya ya tebya lyublyu :****");
     }
 }
